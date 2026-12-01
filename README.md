@@ -40,6 +40,11 @@ First-year Artificial Intelligence & Data Science undergraduate focused on pract
 
 ---
 
+### Certifications
+- **Technical Support Fundamentals** — Google (Coursera) | [Verify Credential](https://coursera.org/verify/BOL8H27763IK)
+
+---
+
 ### Contact
 - **Email:** sourna.kaleeswar@gmail.com  
 - **GitHub:** [github.com/sournakaleeswar](https://github.com/sournakaleeswar)  
